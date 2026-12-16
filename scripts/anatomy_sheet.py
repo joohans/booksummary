@@ -5,12 +5,13 @@
 2026-12-14·16 공개편 2편(우리가 빛의 속도로…·쇼코의 미소)에서
 시청자(가족)가 손가락·다리 이상을 먼저 찾았다.
 
-gen_flux_*.py 의 SCENES 문구에 손·자세 키워드가 있는 장면의 이미지(mood_fNN_*.jpg)를
+gen_flux_*.py 의 SCENES 문구에 손·자세·인물 키워드가 있는 장면의 이미지(mood_fNN_*.jpg)를
 2×2(장당 960×540) 시트로 만든다. 글자 검수(축소 시트) 다음에 이 시트를 눈으로 본다.
 
     .venv/bin/python scripts/anatomy_sheet.py scripts/gen_flux_x.py assets/images/X_flux /tmp/anat_x
     (SCENESET=2 이면 SCENES2 기준)
 
+인물이 나오는 장면은 모두 잡는다(12/16 「스카프 매기」·「립스틱 바르기」가 손 키워드에서 빠진 것을 보고 확대).
 검수 기준: 손가락 수·관절 방향, 손과 물건의 맞물림(찻잔·봉투), 앉거나 누운 자세의 다리·발 개수,
 두 사람이 닿는 부분(포옹·악수)의 팔 개수. 이상하면 _reject/ 로 옮긴다.
 """
@@ -27,7 +28,8 @@ KEYWORDS = re.compile(
     r"pour\w*|writing|sewing|knitting|cup|teacup|envelope|letter|"
     r"sitting|seated|sits|kneel\w*|crouch\w*|squat\w*|lying|lies|curled|"
     r"legs?|feet|foot|barefoot|embrac\w*|hug\w*|holding hands|handshake|dancing|"
-    r"two people|couple|together)\b",
+    r"two people|couple|together|tying|putting|"
+    r"boy|girl|man|men|woman|women|child|children|person|people|priest|monk)\b",
     re.I,
 )
 TW, TH = 960, 540
