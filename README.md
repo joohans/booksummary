@@ -408,6 +408,8 @@ python scripts/run_full_pipeline_from_downloads.py \
 - ★ **장면 이미지는 글자 검수 다음에 인체 검수를 한 번 더 합니다**(2026-12-16) — 축소 시트로는 손가락 개수·꼬인 다리가 안 보입니다.
   `.venv/bin/python scripts/anatomy_sheet.py scripts/gen_flux_<x>.py assets/images/<slug>_flux /tmp/anat_<x>` 가
   손·자세 키워드 장면만 골라 2×2(장당 960×540) 시트로 만듭니다. 손가락 수, 손과 물건(찻잔·봉투)의 맞물림, 앉거나 누운 자세의 다리를 보고 이상하면 `_reject/` 로 옮깁니다
+- 이미 예약된 비공개 영상을 고칠 때는 이미지를 빼고 재렌더한 뒤 `.venv/bin/python scripts/reupload_replace.py <기존ID> <mp4> <썸네일.jpg> --playlist <PL>` 로
+  기존 영상의 제목·설명·태그·현지화·예약시각을 그대로 복사해 올리고, 기존 영상은 목록 승인 후 삭제합니다(2026-12-17, 20편 교체)
 - ★ `_build_flux_prompt()` 는 이제 **스타일 → 피사체 → 레이아웃** 순으로 조립합니다
 - ⛔ `Blue geometric accent lines` 지시도 제거했습니다 — 스타일을 앞으로 옮기자 화면에 **큰 파란 삼각형**으로 그려졌습니다. 기존 편들에선 거의 반영되지 않던 장식이라 잃는 것이 없습니다
 
