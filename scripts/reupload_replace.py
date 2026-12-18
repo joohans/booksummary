@@ -2,7 +2,9 @@
 """예약(비공개) 영상 교체 업로드 — 기존 영상의 제목·설명·태그·현지화·예약시각을 그대로 복사해
 새 파일을 올리고 썸네일·재생목록까지 맞춘다. 기존 영상 삭제는 하지 않는다(승인 후 별도).
 
-사용: .venv/bin/python scripts/reupload_replace.py <old_video_id> <mp4> <thumbnail.jpg> [--playlist PL...]
+사용: .venv/bin/python scripts/reupload_replace.py [--playlist PL...] -- <old_video_id> <mp4> <thumbnail.jpg>
+  ⚠️ 영상 ID가 '-'로 시작할 수 있으므로 위치 인자 앞에 '--' 를 붙인다(2026-12-18 「댈러웨이 부인」 실측).
+  썸네일 403 forbidden 은 업로드 직후 일시 오류일 수 있다 — 재시도하면 된다.
 """
 import argparse, importlib.util, json, sys
 from pathlib import Path
