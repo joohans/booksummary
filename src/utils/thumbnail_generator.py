@@ -119,11 +119,9 @@ def overlay_text(
     ov_draw = ImageDraw.Draw(overlay)
     # 전체에 반투명 어두운 레이어
     for x in range(W):
-        # 좌측 70%는 강하게, 우측은 약하게
-        if x < int(W * 0.70):
-            alpha = int(195 * (1 - x / (W * 0.85)))
-        else:
-            alpha = int(80 * (1 - (x - W * 0.70) / (W * 0.30)))
+        # 왼쪽에서 오른쪽으로 연속해서 옅어지는 그라데이션 (85% 지점에서 0).
+        # 옛 코드는 70% 지점에서 34→80 으로 꺾여 세로 이음선이 보였다(2026-12-20 수정).
+        alpha = int(195 * (1 - x / (W * 0.85)))
         alpha = max(0, min(255, alpha))
         ov_draw.line([(x, 0), (x, H)], fill=(0, 0, 0, alpha))
     img = img.convert("RGBA")

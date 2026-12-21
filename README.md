@@ -444,6 +444,24 @@ Flux 는 수묵화풍 프롬프트에 좌하단 낙관(빨간 도장)을 습관�
 - ⚠️ 낙관은 눈대중보다 **위로 더 걸쳐** 있습니다. 위 경계가 낙관에 물리면 잔상이 남습니다
 - ⛔ `NO seal stamp` / `NO red stamp` 는 듣지 않습니다(Flux 부정어 무시와 같은 문제)
 
+### 오버레이 그라데이션 (2026-12-21 수정)
+
+`overlay_text()` 의 왼쪽 검은 그라데이션은 **알파 195 → 0 단일 선형(가로 85% 지점에서 0)** 입니다.
+옛 코드는 70% 지점에서 34→80 으로 꺾여 세로 이음선이 보였습니다.
+
+### NotebookLM 구간도 검수하세요 (2026-12-21)
+
+Flux 검수는 요약 구간만 봅니다. NLM 슬라이드에도 인물 불일치·깨진 글자·내용 오류가 있습니다(예약 52편 중 28편).
+결함 구간은 음성을 그대로 두고 그 책의 무드 이미지로 덮습니다(GPU 서버에서):
+
+```bash
+ffmpeg -nostdin -i final.mp4 -loop 1 -framerate 30 -t <길이+1> -i mood.jpg \
+  -filter_complex "[1]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1,format=yuv420p[o];[0][o]overlay=0:0:shortest=1:enable='between(t,<시작>,<끝>)'" \
+  -c:v libx264 -preset fast -crf 19 -c:a copy -movflags +faststart out.mp4
+```
+
+- NLM 시작 시각 = 최종 길이 − NLM 영상 길이. `shortest=1` 이 없으면 결과가 1초 길어집니다
+
 ### ⚠️ 제목이 실재 지명·역명과 겹치면 수요 지표가 통째로 오염됩니다
 
 2026-09-12 「사평역」(임철우)은 수요 3,670회/월로 후보 상위였지만, 착수 직전 검색어를 쪼개
