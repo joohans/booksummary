@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>Studio 편집 목록 — NotebookLM 결함 6편</title>
+<style>body{font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;max-width:900px;margin:2em auto;line-height:1.6;color:#222}
+table{border-collapse:collapse;width:100%;margin:1em 0}td,th{border:1px solid #ccc;padding:6px 10px;text-align:left}th{background:#f3f3f3}
+code{background:#f3f3f3;padding:1px 4px;border-radius:3px}.k{font-weight:bold;color:#b00}a{color:#0645ad}</style></head><body>
+<h1>YouTube Studio 편집 목록 (2026-12-23)</h1>
+<p>공개편 NotebookLM 구간 검수에서 나온 중대 결함 6편. Studio 편집기로 잘라내면 <b>영상 ID·조회수·댓글이 그대로</b> 유지된다.
+경계 시각은 GPU150 최종 파일의 무음 구간(요약 끝 ↔ NotebookLM 시작 사이 약 2.5초 무음)으로 확인했다.</p>
+
+<h2>A. 뒷부분 통째로 잘라내기 — 5편 (해설 전체가 다른 내용)</h2>
+<p>편집기 → <b>자르기 및 구간 잘라내기</b> → 끝점을 아래 「끝점」으로 옮김 (그 뒤 전부 삭제) → 미리보기 → 저장.</p>
+<table><tr><th>#</th><th>영상</th><th>현재 길이</th><th class="k">끝점 (여기까지 남김)</th><th>잘리는 내용</th></tr>
+<tr><td>1</td><td>만세전 <a href="https://studio.youtube.com/video/YhBewX4kj-g/editor">YhBewX4kj-g</a></td><td>14:51</td><td class="k">4:57</td><td>3·1운동 역사 해설</td></tr>
+<tr><td>2</td><td>수난이대 <a href="https://studio.youtube.com/video/hsItetT2Ntk/editor">hsItetT2Ntk</a></td><td>12:50</td><td class="k">5:13</td><td>6·25전쟁 국제사 해설</td></tr>
+<tr><td>3</td><td>유자소전 <a href="https://studio.youtube.com/video/23WgiKeuLsQ/editor">23WgiKeuLsQ</a></td><td>15:36</td><td class="k">6:25</td><td>1987년 6월 항쟁 해설</td></tr>
+<tr><td>4</td><td>만무방 <a href="https://studio.youtube.com/video/41uMkywCzGQ/editor">41uMkywCzGQ</a></td><td>13:43</td><td class="k">5:26</td><td>일제강점기 통사 해설</td></tr>
+<tr><td>5</td><td>기억 속의 들꽃 <a href="https://studio.youtube.com/video/KeWoDPb-Cd8/editor">KeWoDPb-Cd8</a></td><td>11:05</td><td class="k">5:32</td><td>윤흥길 「장마」·「아홉 켤레의 구두로 남은 사내」 해설</td></tr>
+</table>
+<p>끝점은 요약 음성이 끝난 뒤 무음 구간 안이다(±0.5초 여유). 미리보기에서 마지막 문장이 잘리지 않았는지만 확인.</p>
+
+<h2>B. 중간 30초 잘라내기 — 1편 (실존 정치인을 닮은 그림)</h2>
+<table><tr><th>영상</th><th class="k">잘라낼 구간</th><th>내용</th></tr>
+<tr><td>도둑맞은 가난 <a href="https://studio.youtube.com/video/ZVsq2s_Or9I/editor">ZVsq2s_Or9I</a> (10:29)</td><td class="k">9:20.8 ~ 9:53.4</td>
+<td>「현대의 가난 소비 사례 — 사진 촬영을 위해 빈민촌을 찾는 정치인들」 슬라이드. 중심 인물이 윤석열 전 대통령과 닮음. 앞뒤 모두 무음 지점</td></tr></table>
+<p>편집기 → 자르기 및 구간 잘라내기 → <b>새 구간 잘라내기</b> → 위 구간 지정 → 저장. (자르기 대신 <b>흐리게 처리 → 맞춤 흐림</b>으로 그림만 가려도 된다 — 그 경우 같은 구간 전체 화면)</p>
+
+<h2>참고</h2>
+<ul><li>저장 후 처리에 수십 분 걸릴 수 있고, 처리 중에도 원본은 계속 재생된다.</li>
+<li>A 5편은 편집이 끝나면 알려 주세요 — 설명란 챕터 「NotebookLM 상세 분석」 줄을 API로 지우겠습니다(잘린 구간을 가리키게 됨).</li>
+<li>잘라낸 해설은 필요하면 나중에 다시 만들 수 있다(NotebookLM 소스를 작품 줄거리 위주로 바꿔서).</li></ul>
+</body></html>
