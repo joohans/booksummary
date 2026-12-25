@@ -237,6 +237,8 @@ python scripts/notebooklm_automator.py --login
 
 원샷 실행 중 로그인 세션이 만료되면 `python3 scripts/nlm_login_window.py`로 재로그인 창을 띄워 VNC로 로그인합니다. 원샷과 같은 Playwright 설정·프로필(`~/.notebooklm_chrome_profile`)을 쓰며, 로그인 완료를 감지하면 창을 닫습니다. (chrome 바이너리를 직접 띄우면 페이지가 로딩에서 멈춥니다.)
 
+YouTube Studio 편집기(영상 자르기 등 API에 없는 작업)가 필요하면 `bash scripts/studio_login_window.sh`로 일반 Chrome 창을 띄워 VNC로 로그인합니다. 작업이 끝나면 Chrome과 x11vnc를 끄고 로그인 프로필(`~/.youtube_studio_chrome`)을 삭제합니다.
+
 #### 기본 사용법
 
 ```bash
