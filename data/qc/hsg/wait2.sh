@@ -1,0 +1,2 @@
+while :; do r=$(timeout 20 ssh -o BatchMode=yes 192.168.0.150 "pgrep -f '[1]0_create_video' >/dev/null && echo RUN || echo END" 2>/dev/null); [ "$r" = END ] && break; sleep 30; done
+date +%T; ssh 192.168.0.150 "tr '\r' '\n' < /tmp/render_hsg.log | grep -v '%|' | tail -5 | cut -c1-200; python3 ~/hsg_ov/patch.py && ffmpeg -nostdin -v error -i ~/booksummary_render/output/Chronicle_of_a_Blood_Merchant_kr_v2.mp4 -f null - 2>&1 | wc -l; md5sum ~/booksummary_render/output/Chronicle*.mp4"
