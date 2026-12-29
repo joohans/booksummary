@@ -22,7 +22,7 @@ from googleapiclient.discovery import build
 KST = timezone(timedelta(hours=9))
 STATUS_KEYS = ("privacyStatus", "embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids")
 ROOT = Path(__file__).resolve().parent.parent
-RECORD_FILES = ["history.md", "output/upload_log.json", "output/upload_log.csv", "data/*.json", "data/**/*.json"]
+RECORD_FILES = ["history.md", "docs/history_archive*.md", "output/upload_log.json", "output/upload_log.csv", "data/*.json", "data/**/*.json"]
 
 
 def record_ids() -> set[str]:

@@ -174,7 +174,7 @@ pip install -r requirements.txt
 >
 > 원인은 **공급만 재고 수요를 안 재기 때문**이다. 경쟁이 낮은 이유가
 > "공급이 적어서"인지 "아무도 안 찾아서"인지 지표가 가르지 못한다.
-> → 수요 측 지표(검색량) 도입이 다음 과제. 상세는 `history.md` 2026-09-08.
+> → 수요 측 지표(검색량) 도입이 다음 과제. 상세는 `docs/history_archive_2026.md` 2026-09-08.
 >
 > ⚠️ 단, 이 결과를 "새 선정 기준이 틀렸다"로 읽으면 안 된다. 검증 표본은 전부 옛 기준 편이고,
 > 새 기준(한국 근현대문학 + 교과서 수록) 9편은 아직 성숙하지 않았다. **판정은 12월 초.**
@@ -1106,6 +1106,8 @@ python src/09_upload_from_metadata.py --privacy private --auto --force
 │   ├── credentials.json
 │   └── google-cloud-tts-key.json
 ├── docs/               # 문서
+│   ├── history_archive_2026.md  # 2026-12-10 이전 작업 기록 (최근 기록은 history.md)
+│   ├── workflow_reference.md  # 가끔 쓰는 절차의 상세 명령어
 │   └── SUMMARY_TEMPLATE.md  # 유튜브 롱폼 영상용 요약 템플릿 (Hook → Summary → Bridge)
 ├── output/             # 생성된 영상 및 썸네일
 ├── scripts/            # 유틸리티 스크립트
