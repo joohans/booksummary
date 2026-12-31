@@ -1,0 +1,274 @@
+{
+  "sprint": "shorts-sprint-3",
+  "started": "2026-12-31",
+  "note": "저작권이 끝난 19세기 고전 5편(12/31 네이버 수요: 폭풍의 언덕 22,020 · 레 미제라블 19,730 · 프랑켄슈타인 17,860 · 모비딕 11,260 · 죄와 벌 8,910). 처음 후보였던 현대 소설 5편은 저작권이 있어 제외. 대사는 원작 줄거리를 바탕으로 새로 썼다. 판독은 마지막 편 공개 8주 뒤",
+  "title_y": 270,
+  "style": "cinematic period drama photograph, full bleed vertical composition, shallow depth of field, soft natural light, bright enough exposure, realistic anatomy",
+  "shorts": [
+    {
+      "slug": "wuthering_heights",
+      "book": "폭풍의 언덕",
+      "author": "에밀리 브론테",
+      "genre": "고전 소설",
+      "long_video": null,
+      "era": "Yorkshire moors, England, late 18th century, windswept hills, muted earthy colors",
+      "lines": [
+        [
+          "사랑한 여자를 잃은 남자가 두 집안을 통째로 무너뜨립니다. 폭풍의 언덕입니다.",
+          "a dark-haired man in a long 18th century coat standing alone on a windswept moor under storm clouds, seen from behind"
+        ],
+        [
+          "언쇼 씨는 길에서 떠돌던 고아를 집에 데려와 히스클리프라는 이름을 줍니다.",
+          "a kind older man in a long 18th century coat kneeling to greet a small ragged dark-haired boy on a grassy moor, both faces visible, a clear gap between them"
+        ],
+        [
+          "딸 캐서린은 히스클리프와 단짝이 되지만, 오빠 힌들리는 그를 미워하며 하인으로 부립니다.",
+          "a young girl and a dark-haired boy in simple 18th century clothes running together through purple heather on the moor"
+        ],
+        [
+          "캐서린은 그를 사랑하면서도, 부유한 이웃 에드거의 청혼을 받아들입니다.",
+          "portrait of a young woman in a pale 18th century dress beside a plain stone wall, sad eyes, soft window light, head and shoulders"
+        ],
+        [
+          "그와 결혼하면 자신이 초라해진다는 말을 엿들은 히스클리프는 그날 밤 집을 떠납니다.",
+          "a dark-haired young man in a long brown wool coat walking away across an open moor in rain, seen from behind, full clothing, gray evening light"
+        ],
+        [
+          "삼 년 뒤 부자가 되어 돌아온 그는 복수를 시작하고, 캐서린은 딸을 낳고 숨을 거둡니다.",
+          "a man in a fine dark 18th century coat standing under a bare tree in cold morning fog, grieving"
+        ],
+        [
+          "그는 두 집안의 재산을 모두 빼앗고, 캐서린의 딸까지 자기 아들과 억지로 결혼시킵니다.",
+          "a stern middle-aged man with dark hair sitting in a high-backed wooden chair beside a fireplace, warm firelight on his face"
+        ],
+        [
+          "하지만 끝내 복수할 마음마저 잃고, 캐서린의 환영을 그리워하다 세상을 떠납니다.",
+          "an open window with a pale curtain blowing in the wind, morning rain light, empty simple bed"
+        ],
+        [
+          "남은 아이들은 서로 사랑하게 됩니다. 증오는 한 세대에서 끝나고, 언덕에는 고요가 찾아옵니다.",
+          "a young man with short dark hair in a wool coat and a young woman with long fair hair in a blue 18th century dress walking side by side through blooming heather, calm sunlight"
+        ]
+      ],
+      "reseed": {
+        "2": 1,
+        "4": 1,
+        "5": 1,
+        "9": 1
+      }
+    },
+    {
+      "slug": "les_miserables",
+      "book": "레 미제라블",
+      "author": "빅토르 위고",
+      "genre": "고전 소설",
+      "long_video": null,
+      "era": "France, 1815 to 1833, natural light, muted colors",
+      "lines": [
+        [
+          "빵 한 덩이를 훔친 죄로 십구 년을 갇혀 산 남자가 있습니다. 레 미제라블의 장 발장입니다.",
+          "a round rustic loaf of brown bread on a rough wooden table in front, a weathered bearded man in a ragged brown coat looking at it, plain stone wall"
+        ],
+        [
+          "출소한 그를 아무도 받아 주지 않을 때, 미리엘 주교가 잠자리와 식사를 내어 줍니다.",
+          "portrait of an elderly gentle clean-shaven priest in a plain black cassock smiling kindly in an open doorway, warm daylight"
+        ],
+        [
+          "장 발장은 은그릇을 훔쳐 달아나지만, 주교는 그것이 선물이었다며 은촛대까지 건넵니다.",
+          "two separate tall polished silver candlesticks standing side by side on a rustic wooden table, soft daylight, plain wall behind"
+        ],
+        [
+          "새사람이 된 그는 이름을 바꾸고 시장이 됩니다. 그러나 자베르 경감이 정체를 의심합니다.",
+          "a stern man in a long dark 1820s overcoat with gray sideburns watching from the shade of a stone arch"
+        ],
+        [
+          "그는 가난 속에 죽어 간 팡틴에게 약속합니다. 홀로 남은 딸 코제트를 지키겠다고.",
+          "a gray-haired man in a dark coat and a little girl in a worn dress walking away side by side on a winter forest path, seen from behind at a distance"
+        ],
+        [
+          "세월이 흘러 코제트는 청년 마리우스와 사랑에 빠지고, 파리에서는 봉기가 일어납니다.",
+          "a young man in a dark 1830s coat and a young woman in a pale 1830s dress standing face to face in a sunny green garden, waist up"
+        ],
+        [
+          "장 발장은 붙잡힌 자베르를 풀어 주고, 다친 마리우스를 업고 하수도를 빠져나옵니다.",
+          "a dim old stone tunnel with shallow water on the floor, a distant man in a dark coat walking toward bright daylight at the end"
+        ],
+        [
+          "은혜와 법 사이에서 무너진 자베르는 강물에 몸을 던집니다.",
+          "a wide dark river flowing beneath a stone bridge at dawn, mist, nobody around"
+        ],
+        [
+          "장 발장은 코제트와 마리우스 곁에서 눈을 감습니다. 머리맡에는 주교의 은촛대가 빛나고 있었습니다.",
+          "two silver candlesticks with lit candles on a plain wooden bedside table, warm glow, simple bedroom"
+        ]
+      ],
+      "reseed": {
+        "1": 1,
+        "2": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "3": 1
+      },
+      "thumb_img": 3
+    },
+    {
+      "slug": "frankenstein",
+      "book": "프랑켄슈타인",
+      "author": "메리 셸리",
+      "genre": "고전 소설",
+      "long_video": "KsoVW_dHzN4",
+      "era": "Switzerland and the Arctic, 1790s, cold natural light, alpine landscapes",
+      "lines": [
+        [
+          "프랑켄슈타인은 괴물의 이름이 아닙니다. 괴물을 만든 사람의 이름입니다.",
+          "head and shoulders portrait of a pale young man in a 1790s dark coat with a white neckcloth, anxious eyes, snowy mountains far behind"
+        ],
+        [
+          "젊은 과학도 빅터 프랑켄슈타인은 생명의 비밀에 사로잡혀, 시신을 모아 새 생명을 만듭니다.",
+          "a tired young man in a white 1790s shirt working by candlelight in a bare attic room, glass vessels on a wooden table"
+        ],
+        [
+          "그런데 그것이 눈을 뜨자, 빅터는 겁에 질려 달아나 버립니다.",
+          "a frightened young man in a white shirt running down a dim stone staircase, motion blur"
+        ],
+        [
+          "버려진 피조물은 숲에 숨어 살며, 한 가족을 엿보고 말과 글을 배웁니다.",
+          "a very tall lonely figure with long dark hair wrapped in a ragged cloak, seen from behind among forest trees, looking at a small distant cottage"
+        ],
+        [
+          "하지만 다가갈 때마다 사람들은 비명을 지르고 때립니다. 외로움은 분노로 바뀝니다.",
+          "a very tall figure in a ragged cloak sitting alone in the rain under a tree, head bowed, face hidden"
+        ],
+        [
+          "그는 빅터의 어린 동생을 죽이고, 자신과 같은 짝을 만들어 달라고 요구합니다.",
+          "a tall cloaked figure and a young man in a dark coat facing each other on a vast alpine glacier, distant view"
+        ],
+        [
+          "빅터가 만들던 짝을 부수자, 피조물은 빅터의 친구와 신부의 목숨을 빼앗습니다.",
+          "a white lace wedding veil lying on an old wooden floor, close-up, cold morning light from the side"
+        ],
+        [
+          "빅터는 북극까지 그를 뒤쫓다, 탐험가의 배에서 지쳐 숨을 거둡니다.",
+          "an old wooden sailing ship trapped among ice floes in the Arctic, seen from far away, pale sun, endless white"
+        ],
+        [
+          "피조물은 죽은 창조자 앞에서 슬퍼하며, 스스로 생을 끝내겠다고 말하고 어둠 속으로 사라집니다.",
+          "a small distant lone figure standing on an ice raft drifting away on a gray Arctic sea, vast mist"
+        ]
+      ],
+      "reseed": {
+        "1": 1,
+        "7": 1,
+        "8": 1
+      },
+      "thumb_img": 8
+    },
+    {
+      "slug": "moby_dick",
+      "book": "모비딕",
+      "author": "허먼 멜빌",
+      "genre": "고전 소설",
+      "long_video": "CopMNCTRC5k",
+      "era": "1840s American whaling voyage, open ocean, dramatic sea light",
+      "lines": [
+        [
+          "다리를 앗아 간 흰 고래에게 복수하려고, 배 한 척을 통째로 거는 선장이 있습니다.",
+          "an old weathered sea captain with a gray beard in a dark 1840s coat gripping a ship's rail, stormy ocean behind"
+        ],
+        [
+          "바다가 그리운 청년 이슈메일은 작살잡이 퀴퀘그와 친구가 되어 포경선 피쿼드호에 오릅니다.",
+          "two young sailors in 1840s wool coats seen from behind shoulder to shoulder, waist up, looking at the open sea, morning haze"
+        ],
+        [
+          "항해가 시작되고 며칠 뒤, 고래뼈로 만든 의족을 한 선장 에이해브가 모습을 드러냅니다.",
+          "waist-up portrait of an old gray-bearded sea captain in a long dark coat, stern stare, sails and overcast sky behind"
+        ],
+        [
+          "그는 기둥에 금화를 하나 박아 두고 약속합니다. 흰 고래를 가장 먼저 찾는 사람에게 주겠다고.",
+          "a thick weathered wooden ship mast on a sailing ship at golden hour, one tiny shining gold dot far up on the wood, open sea behind"
+        ],
+        [
+          "일등 항해사 스타벅은 짐승에게 복수하는 것은 미친 짓이라며 말리지만, 선장은 듣지 않습니다.",
+          "two men in dark 1840s sailor coats facing each other on a ship deck, waist up, tense mood, cloudy daylight"
+        ],
+        [
+          "아들을 잃은 다른 배의 선장이 도움을 청해도, 에이해브는 고래만 쫓아 지나칩니다.",
+          "a lone old wooden sailing ship on a wide empty ocean at sunset, seen from far away"
+        ],
+        [
+          "마침내 모비딕이 나타납니다. 사흘 동안의 추격 끝에, 고래는 피쿼드호를 들이받습니다.",
+          "a giant white sperm whale with a huge blunt square head breaching out of dark stormy waves, spray and foam, seen from the side"
+        ],
+        [
+          "에이해브는 자기가 던진 작살 줄에 목이 감겨 바다로 끌려가고, 배는 모두와 함께 가라앉습니다.",
+          "broken wooden planks and a loose rope floating in a swirling dark sea, foam, dramatic light"
+        ],
+        [
+          "살아남은 사람은 이슈메일 하나. 친구를 위해 만들었던 나무 관을 붙잡고 바다를 떠돌았습니다.",
+          "a rectangular wooden chest floating alone on a vast calm open ocean at dawn, wide empty horizon, soft pink light"
+        ]
+      ],
+      "reseed": {
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 1,
+        "7": 1,
+        "9": 2
+      }
+    },
+    {
+      "slug": "crime_and_punishment",
+      "book": "죄와 벌",
+      "author": "표도르 도스토옙스키",
+      "genre": "고전 소설",
+      "long_video": "nHs48G5txbk",
+      "era": "St. Petersburg, Russia, 1860s, hot dusty summer, muted yellow light",
+      "lines": [
+        [
+          "세상을 위해서라면 나쁜 사람 하나쯤 죽여도 될까요? 한 가난한 대학생이 이 생각을 실행합니다.",
+          "a gaunt pale young man in a worn 1860s coat, feverish eyes, close-up portrait, yellow light"
+        ],
+        [
+          "라스콜니코프는 비범한 사람에게는 법을 넘어설 권리가 있다고 믿습니다.",
+          "a thin young man in a worn coat lying on a narrow sofa in a tiny attic room, staring at the ceiling"
+        ],
+        [
+          "그는 전당포 노파를 도끼로 죽이고, 뜻밖에 들어온 노파의 여동생까지 해칩니다.",
+          "a dim narrow empty stairwell with worn stone steps, a long human shadow on the plain wall, tense"
+        ],
+        [
+          "훔친 물건은 써 보지도 못하고 돌 밑에 숨깁니다. 그때부터 열병과 공포가 그를 덮칩니다.",
+          "head and shoulders portrait of a feverish pale young man with messy brown hair in a worn dark coat, sweat on his forehead, frightened eyes, yellow wall behind"
+        ],
+        [
+          "예심 판사 포르피리는 증거도 없이, 말만으로 그의 마음을 조여 옵니다.",
+          "portrait of a round-faced middle-aged man in an 1860s frock coat with a sly calm smile, alone in a study, warm lamplight, head and shoulders"
+        ],
+        [
+          "그는 가족을 위해 몸을 팔며 살아가는 소냐를 만나고, 그녀에게 모든 것을 털어놓습니다.",
+          "a gentle thin young woman with a plain shawl listening sadly to a young man in a bare room, candlelight"
+        ],
+        [
+          "그를 끌어안은 소냐가 말합니다. 광장에 나가 땅에 입을 맞추고, 사람들 앞에서 죄를 고백하라고.",
+          "a young man in a worn coat kneeling on dusty ground bending down, summer light, blurred background"
+        ],
+        [
+          "라스콜니코프는 마침내 자수하고, 시베리아에서 팔 년의 유형을 살게 됩니다. 소냐도 그를 따라갑니다.",
+          "a young woman in a shawl and a young man in a rough gray coat walking on a wide snowy plain, distant view"
+        ],
+        [
+          "어느 이른 아침 강가에서, 그는 소냐의 무릎을 안고 눈물을 쏟습니다. 사랑을 깨달은 그 순간, 새로운 삶이 시작됩니다.",
+          "a young man with short hair and a young woman in a green shawl standing close together beside a wide river at early morning, seen from behind, waist up, golden light"
+        ]
+      ],
+      "reseed": {
+        "4": 2,
+        "5": 1,
+        "9": 1
+      },
+      "thumb_img": 7
+    }
+  ]
+}

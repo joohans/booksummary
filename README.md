@@ -109,6 +109,7 @@ pip install -r requirements.txt
 .venv/bin/python scripts/make_shorts.py data/shorts/sprint1.json tts --only gatsby   # 단계·편 단위 실행
 .venv/bin/python scripts/upload_shorts.py data/shorts/sprint1.json --start 2026-10-05 --per-day 2 --dry-run
 ```
+- 설정 옵션: `long_video: null`(본편 없는 책, 설명란 링크 생략) · `thumb_img`(썸네일 배경 장면 번호) · `reseed`(장면별 다시 뽑기)
 - 이미지(Flux 세로)는 반드시 눈으로 검수 — 건물 정면에 간판·한자, 하단에 가짜 서명, 가끔 시대착오가 생긴다
 - 렌더는 GPU150 ffmpeg(loudnorm -16 LUFS). 업로드는 비공개 + 예약, 커스텀 썸네일, 재생목록 「1분 줄거리 (Shorts)」
 

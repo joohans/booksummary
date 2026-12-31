@@ -254,7 +254,8 @@ def step_thumb(cfg, s):
     d = shorts_dir(s["slug"])
     out = ROOT / "output" / "shorts" / f"{s['slug']}_thumb.jpg"
     out.parent.mkdir(parents=True, exist_ok=True)
-    src = Image.open(d / "img_01.jpg").convert("RGB")
+    # thumb_img: 썸네일 배경 장면 번호(기본 1). 제목이 얼굴을 가리면 피사체가 아래쪽인 장면으로 바꾼다
+    src = Image.open(d / f"img_{s.get('thumb_img', 1):02d}.jpg").convert("RGB")
     sw, sh = src.size
     scale = max(W / sw, H / sh)
     src = src.resize((int(sw * scale + 0.5), int(sh * scale + 0.5)), Image.LANCZOS)
@@ -337,15 +338,16 @@ def step_render(cfg, s):
 # ── 메타데이터 ───────────────────────────────────────────────────
 def step_meta(cfg, s):
     out = ROOT / "output" / "shorts" / f"{s['slug']}.metadata.json"
-    url = f"https://www.youtube.com/watch?v={s['long_video']}"
+    # 본편이 아직 없는 책은 long_video 를 null 로 둔다 → 설명란에서 본편 링크를 뺀다
+    link = f"▶ 전체 해설 본편: https://www.youtube.com/watch?v={s['long_video']}\n\n" if s.get("long_video") else ""
     title = f"{s['book']} 줄거리 1분 요약 (결말 포함) | {s['author']} #shorts"
     desc = (f"『{s['book']}』({s['author']}) 줄거리를 1분으로 정리했습니다. 결말까지 포함합니다.\n\n"
-            f"▶ 전체 해설 본편: {url}\n\n"
+            f"{link}"
             f"#{s['book'].replace(' ', '')} #{s['book'].replace(' ', '')}줄거리 #책요약 #줄거리 #shorts")
     tags = [s["book"], f"{s['book']} 줄거리", f"{s['book']} 요약", f"{s['book']} 결말", f"{s['book']} 해설",
             s["author"], "줄거리", "책요약", "1분 요약", s.get("genre", "고전 소설"), "shorts"]
     meta = {"video_path": f"output/shorts/{s['slug']}.mp4", "title": title, "description": desc, "tags": tags,
-            "language": "ko", "long_video": s["long_video"], "book": s["book"]}
+            "language": "ko", "long_video": s.get("long_video"), "book": s["book"]}
     out.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"  meta {s['slug']}: {title} ({len(title)}자)")
 

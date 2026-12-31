@@ -76,8 +76,8 @@ def main():
 
     # 본편 기준값(업로드 전 누적 조회수)
     if "baseline" not in state:
-        ids = [s["long_video"] for s in cfg["shorts"]]
-        vs = yt.videos().list(part="statistics", id=",".join(ids)).execute()["items"]
+        ids = [s["long_video"] for s in cfg["shorts"] if s.get("long_video")]
+        vs = yt.videos().list(part="statistics", id=",".join(ids)).execute()["items"] if ids else []
         state["baseline"] = {"date": dt.date.today().isoformat(),
                              "long_views": {v["id"]: int(v["statistics"].get("viewCount", 0)) for v in vs}}
         out.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -103,7 +103,7 @@ def main():
             retry(lambda: yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute())
         retry(lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
             "playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute())
-        state["videos"][s["slug"]] = {"id": vid, "book": s["book"], "publish_at": at, "long_video": s["long_video"]}
+        state["videos"][s["slug"]] = {"id": vid, "book": s["book"], "publish_at": at, "long_video": s.get("long_video")}
         out.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"✅ {s['book']}: https://youtube.com/shorts/{vid}  ({at})")
     print(f"재생목록: https://www.youtube.com/playlist?list={pl}")

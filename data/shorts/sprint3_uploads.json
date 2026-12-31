@@ -1,0 +1,43 @@
+{
+  "videos": {
+    "wuthering_heights": {
+      "id": "QALfWwXQAZk",
+      "book": "폭풍의 언덕",
+      "publish_at": "2027-01-01T09:00:00Z",
+      "long_video": null
+    },
+    "les_miserables": {
+      "id": "9WBueZ5kwIo",
+      "book": "레 미제라블",
+      "publish_at": "2027-01-01T09:30:00Z",
+      "long_video": null
+    },
+    "frankenstein": {
+      "id": "-lQtjnlJEOo",
+      "book": "프랑켄슈타인",
+      "publish_at": "2027-01-02T09:00:00Z",
+      "long_video": "KsoVW_dHzN4"
+    },
+    "moby_dick": {
+      "id": "wAaFo7h0Vh8",
+      "book": "모비딕",
+      "publish_at": "2027-01-02T09:30:00Z",
+      "long_video": "CopMNCTRC5k"
+    },
+    "crime_and_punishment": {
+      "id": "k4n04dCn2ec",
+      "book": "죄와 벌",
+      "publish_at": "2027-01-03T09:00:00Z",
+      "long_video": "nHs48G5txbk"
+    }
+  },
+  "baseline": {
+    "date": "2026-12-31",
+    "long_views": {
+      "KsoVW_dHzN4": 42,
+      "CopMNCTRC5k": 2049,
+      "nHs48G5txbk": 182
+    }
+  },
+  "playlist": "PLQ1yUQ83apHI"
+}
