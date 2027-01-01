@@ -28,7 +28,7 @@
 
 1. **재측정·중복 확인** — 수요·경쟁 게이트를 다시 재고, 채널 제목과 대조한다 (`shift_schedule.channel_video_ids()`)
 2. **번역 매핑** — `src/utils/translations.py` 에 책·저자를 추가하고 GPU150 에 `src/` 를 rsync 한다
-3. **NLM 소스** — `data/notebooklm_urls/{제목}_part1_ko.md`. 결말까지 담긴 작품 문서·서평 위주. 메모리 `project_gotchas_nlm` 을 먼저 읽는다
+3. **NLM 소스** — `data/notebooklm_urls/{제목}_part1_ko.md`. 결말까지 담긴 작품 문서·서평 위주(장편 원문 전체는 넣지 않는다). `# FOCUS: …` 줄에 집중 주제를 적는다. 메모리 `project_gotchas_nlm` 을 먼저 읽는다
 4. **요약 원고** — `assets/summaries/{영문제목}_summary_ko.md`. 메모리 `project_gotchas_tts` 를 먼저 읽는다
    - 책 제목·저자·설명 줄은 HTML 주석(`<!-- -->`)으로 감싼다 (음성에서 제외된다)
    - 구조는 `[HOOK]` / `[BODY]` / `[BRIDGE]`

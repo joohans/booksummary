@@ -12,6 +12,8 @@
     - data/notebooklm_urls/{제목_언더스코어}_part{N}_ko.md 소스 파일 존재
     - ~/.notebooklm_chrome_profile 에 Google 로그인 세션 (만료 시 VNC 로그인 안내 출력)
 
+집중 주제: 소스 md 에 `# FOCUS: …` 줄을 적으면 「어떤 부분에 집중해야 하나요?」 칸에 넣는다(여러 줄은 이어 붙임).
+
 출력: input/{제목_언더스코어}_Part{N}_video_kr.mp4
 
 멈춘 생성(스피너 지속) 대응: 해당 파트만 --only 로 재실행하면 새 노트북으로 재생성된다.
@@ -119,7 +121,9 @@ async def run(title: str, part_nums: list[int]) -> None:
                 results[part_title] = None
                 continue
 
-            video = await na._generate_and_download_video(page, str(out_path))
+            focus = " ".join(l[len("# FOCUS:"):].strip() for l in urls_file.read_text(encoding="utf-8").splitlines()
+                             if l.startswith("# FOCUS:"))
+            video = await na._generate_and_download_video(page, str(out_path), focus)
             results[part_title] = video
             print(("OK " if video else "FAIL ") + part_title + f": {video}", flush=True)
             await ctx.storage_state(path=str(SESSION_FILE))

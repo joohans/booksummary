@@ -690,7 +690,25 @@ async def _click_studio_card(page, card_text: str) -> bool:
     return False
 
 
-async def _generate_and_download_video(page, output_path: str) -> Optional[str]:
+async def _fill_video_focus(page, focus: str) -> bool:
+    """맞춤설정 대화상자의 「동영상에서 어떤 부분에 집중해야 하나요?」 칸에 집중 주제를 넣는다."""
+    boxes = page.locator("mat-dialog-container textarea, [role='dialog'] textarea, .cdk-overlay-container textarea")
+    for i in range(await boxes.count()):
+        box = boxes.nth(i)
+        try:
+            await box.scroll_into_view_if_needed(timeout=3000)
+            await box.fill(focus, timeout=5000)
+            ok = (await box.input_value()).strip() == focus.strip()
+            await _screenshot(page, "step4_focus_filled")
+            if ok:
+                return True
+        except Exception as e:
+            print(f"   집중 주제 입력 재시도: {str(e)[:80]}")
+    await _screenshot(page, "err_focus")
+    return False
+
+
+async def _generate_and_download_video(page, output_path: str, focus: str = "") -> Optional[str]:
     """동영상 개요 → 생성 → 다운로드"""
 
     # 1. 오버레이 정리 + 소스 처리 대기
@@ -779,6 +797,13 @@ async def _generate_and_download_video(page, output_path: str) -> Optional[str]:
         await _screenshot(page, "step4_format_selected")
     else:
         print("   ⚠️ '설명 동영상' 카드를 못 찾았다 — 짧은 버전으로 생성될 수 있다")
+
+    # 2-c. 집중 주제 (2027-01-01 추가) — 없으면 NLM 이 한 장면에 쏠릴 수 있다
+    if focus:
+        if not await _fill_video_focus(page, focus):
+            print("   ❌ 집중 주제 칸을 못 찾아 생성하지 않음")
+            return None
+        print(f"   ✅ 집중 주제 입력: {focus[:40]}…")
 
     # 3. "생성" 버튼 찾기 (최대 20초 대기)
     # ⚠️ _clear_overlays() 호출하면 Escape로 모달이 닫히므로 호출하지 않음!
